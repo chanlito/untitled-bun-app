@@ -8,8 +8,8 @@
       "packages/*"
     ],
     "catalog": {
-      "@hono/zod-openapi": "^1.6.3",
-      "@types/bun": "^1.4.4",
+      "@hono/zod-openapi": "^1.6.5",
+      "@types/bun": "^1.5.0",
       "hono": "^4.13.14",
       "zod": "^4.6.7"
     }
